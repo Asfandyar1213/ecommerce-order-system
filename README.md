@@ -233,21 +233,3 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- **React Team** - For the amazing framework
-- **Vite Team** - For the lightning-fast build tool
-- **Tailwind CSS** - For the utility-first CSS framework
-- **Open Source Community** - For inspiration and tools
-
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/Asfandyar1213/ecommerce-order-system/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Asfandyar1213/ecommerce-order-system/discussions)
-- **Email**: [Your Email]
-
----
-
-**Built with ❤️ by [Asfandyar1213](https://github.com/Asfandyar1213)**
-
-*Star this repository if you find it helpful! ⭐*
